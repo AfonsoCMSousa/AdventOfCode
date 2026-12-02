@@ -8,11 +8,25 @@ This repository contains my solutions for the Advent of Code challenges. Each ye
 Inside each ```yyyy/DayX/``` directory, you can compile and run the provided C++ code using the following command:
 ```bash
 g++ -std=c++23 -O2 ./main.cpp -o ./run
+./run <input_file>
 ```
 
 ### For C solutions: 
 ```bash
 gcc -O2 ./main.c -o ./run
+./run <input_file>
+```
+
+### For Pascal solutions:
+- Part 1
+```bash
+fpc -O2 "-Fu.." "-FU../build" -o"run" main.pas
+./run <input_file>
+```
+- Part 2
+```bash
+fpc -O2 "-Fu.." "-FU../build" -dPART2 -o"run" main.pas
+./run <input_file>
 ```
 
 ## Important

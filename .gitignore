@@ -1,4 +1,6 @@
-/*/Day*/run
+*/Day*/run
+*/Day*/*.o
+*/Day*/*.exe
 
 */Day*/**/input.txt
 */Day*/**/example.txt
