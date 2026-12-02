@@ -11,6 +11,7 @@ Var
     i, max_i: integer;
     max: Int32;
 Begin
+    max_i := -1;
     max := 0;
     for i := 0 to 999 do 
     Begin
@@ -29,6 +30,7 @@ Var
     i, min_i: integer;
     min: Int32;
 Begin
+    min_i := -1;
     min := 999;
     for i := 0 to 999 do 
     Begin
@@ -66,12 +68,6 @@ Begin
             HashNums[x] := HashNums[x] + 1;
         End;
     End;
-
-    for i := 0 to 999 do
-    Begin
-        if HashNums[i] = 0 then
-            Continue;  
-    End;    
 
     {$IFDEF PART2}
     // Part2    
