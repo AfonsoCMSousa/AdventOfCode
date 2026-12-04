@@ -38,8 +38,16 @@ Begin
     total := 0;
 
     {$IFDEF PART2}
-    // Part2   
-    
+    // Part2  
+    // Left TODO
+    for i := 1 to Length(RobotProgram) do 
+    Begin
+        Repeat
+            total := total + 1;
+            MoveRobotForward();
+        Until GetCurrentPosition() = RobotProgram[i];
+        Continue;
+    End; 
 
 
     WriteLn('The total of the multiplication of the 3 least common IDs is: ', total); 
